@@ -1,4 +1,6 @@
-Motivo de escolha das user stories: Reaproveitamento.
+Motivo de escolha das user stories: **Reaproveitamento**.
+
+
 
 US01:
 
