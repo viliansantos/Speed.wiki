@@ -1,3 +1,5 @@
+Motivo de escolha das user stories: Reaproveitamento.
+
 US01:
 
 **COMO** mecânico morador do interior
