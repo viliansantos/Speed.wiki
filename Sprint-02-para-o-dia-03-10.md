@@ -1,0 +1,1 @@
+Entrega final da plataforma, com recursos de UX e totalmente funcional.
